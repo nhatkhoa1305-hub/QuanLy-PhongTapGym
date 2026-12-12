@@ -387,3 +387,35 @@
   - NONE
 
 ---
+
+# 12/12/2026
+
+## Bách Nhật Khoa
+
++ Task completed:
+  - NONE
+
++ Working:
+  - Chuẩn bị báo cáo database
+
++ Roadblocks:
+  - NONE
+
++ Plan for next day:
+  - NONE
+
+## Phạm Đình Kiên
+
++ Task completed:
+  - NONE
+    
++ Working:
+  - Bổ sung và hoàn thiện các bước trước đó (Tiếp tục)
+
++ Roadblocks:
+  - NONE
+
++ Plan for next day:
+  - NONE
+
+---
