@@ -1,0 +1,1 @@
+ALTER TYPE "ClassStatus" ADD VALUE 'CANCELLED';

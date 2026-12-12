@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+**/node_modules/
+**/dist/
+**/coverage/
+code/backend/src/generated/
+*.log
+.DS_Store

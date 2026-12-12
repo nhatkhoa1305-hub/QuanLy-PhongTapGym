@@ -1,0 +1,40 @@
+{
+  "name": "qlgym-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.js",
+    "start": "tsx src/server.js",
+    "build": "tsx --eval \"import('./src/app.js')\"",
+    "test": "node ./tests/run-with-postgres.js",
+    "db:generate": "prisma generate",
+    "db:migrate": "node ./scripts/require-migration-url.js && prisma migrate dev",
+    "db:resolve-init": "node ./scripts/require-migration-url.js && prisma migrate resolve --applied 20261205070706_init",
+    "db:deploy": "node ./scripts/require-migration-url.js && prisma migrate deploy",
+    "db:seed": "tsx prisma/seed.js"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pino": "^9.14.0",
+    "pino-http": "^10.5.0",
+    "pg": "^8.16.3",
+    "tsx": "^4.20.6",
+    "zod": "^4.1.12",
+    "prisma": "^7.10.1"
+  },
+  "overrides": {
+    "effect": "^3.22.1"
+  }
+}
